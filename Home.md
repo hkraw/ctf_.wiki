@@ -1,1 +1,1 @@
-Welcome to the ctf_ wiki!
+**Welcome to my solution page.**
